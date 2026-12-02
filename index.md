@@ -263,11 +263,12 @@ We invite the submission of papers to be presented as posters at our session. We
 Papers will be evaluated on a rolling basis.
 
 - **Submission link:** <https://forms.gle/iCUqXb6DUZuHuynz6>
-- **Deadline:** November 30, 2026, at 23:59 AoE
+- **Deadline:** ~~November 30, 2026, at 23:59 AoE~~ December 7, 2026, at 11:59 AM CET (Paris Time)
 
 **Notes:**
 - Contributions are non-archival.
 - Information about the accepted papers and the poster size will be communicated soon.
+- To attend the session, you must be registered for the [ELLIS UnConference 2026](https://ellis-unconference.github.io/#registration).
 
 # Organizers
 
