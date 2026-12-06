@@ -39,10 +39,10 @@ Order and time of presentations to be confirmed.
 | Time  |                 | Speaker | Title   |
 | ----- | -------------------- | ------- | ----- |
 | 14:00 | **Welcome & framing** | Organizers | |
-| 14:10 | **Speaker 1** | [Antonio Orvieto](https://orvi.altervista.org/) | TBC |
+| 14:10 | **Speaker 1** | [Antonio Orvieto](https://orvi.altervista.org/) | Challenges of Training Efficient Sequence Models |
 | 14:35 | **Speaker 2** | [Olga Saukh](https://sites.google.com/view/olgasaukh/home) | TBC |
 | 15:00 | **Speaker 3** | [Dan O'Neill](https://www.danoneill.org) | TBC |
-| 15:25 | **Speaker 4** | [Gaël Varoquaux](https://gael-varoquaux.info/) | TBC |
+| 15:25 | **Speaker 4** | [Gaël Varoquaux](https://gael-varoquaux.info/) | AI: is bigger actually better? |
 | 15:50 | **Closing: commitments & next steps** | – | |
 
 <!-- Previous schedule (EurIPS 2025 copy)
