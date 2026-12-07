@@ -40,8 +40,8 @@ Order and time of presentations to be confirmed.
 | ----- | -------------------- | ------- | ----- |
 | 14:00 | **Welcome & framing** | Organizers | |
 | 14:10 | **Speaker 1** | [Antonio Orvieto](https://orvi.altervista.org/) | Challenges of Training Efficient Sequence Models |
-| 14:35 | **Speaker 2** | [Olga Saukh](https://sites.google.com/view/olgasaukh/home) | TBC |
-| 15:00 | **Speaker 3** | [Dan O'Neill](https://www.danoneill.org) | TBC |
+| 14:35 | **Speaker 2** | [Olga Saukh](https://sites.google.com/view/olgasaukh/home) | Efficiency and Beyond: The Hard Problem of Frugal AI |
+| 15:00 | **Speaker 3** | [Dan O'Neill](https://www.danoneill.org) | Aligning AI with Human Wellbeing and Environmental Sustainability |
 | 15:25 | **Speaker 4** | [Gaël Varoquaux](https://gael-varoquaux.info/) | AI: is bigger actually better? |
 | 15:50 | **Closing: commitments & next steps** | – | |
 
